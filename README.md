@@ -119,7 +119,7 @@ Status meanings: **pending** = not completed (includes overdue), **upcoming** = 
 Add screenshots of the running app to `screenshots/` and reference them here, for example:
 
 ```
-![Create Account](screenshots/Screenshot_20261216-145929.png)
+![Create Account](/screenshots/Screenshot_20261216-145929.png)
 ![Login](screenshots/Screenshot_20261216-150122.png)
 ![Tasks](screenshots/Screenshot_20261216-150234.png)
 ![Task form](screenshots/Screenshot_20261216-150218.png)
