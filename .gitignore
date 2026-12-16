@@ -1,0 +1,47 @@
+# ---------- Secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Backend ----------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+coverage/
+logs/
+*.log
+
+# ---------- Mobile ----------
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/key.properties
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# iOS / macOS
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+**/xcuserdata/
+
+# ---------- Editors ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
